@@ -21,7 +21,7 @@ Out of scope (cut on purpose): multi-token prediction, FP8, DualPipe, YaRN, spar
 ## Repository layout
 
 ```
-micro-deepseek/
+ShallowSeek/
   Tokenizer/
     tokenizer.json            # Mistral 32k (ids 0-31999, <unk>=0 <s>=1 </s>=2)
     tokenizer.py              # load, encode, decode, add BOS/EOS
